@@ -1,0 +1,6 @@
+{
+  "name": "AI Job Hunter",
+  "description": "Intelligent career assistant for AI CV generation, job discovery, match scoring, supervised applications, and tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
